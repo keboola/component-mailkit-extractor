@@ -1,1 +1,1 @@
-Email and SMS marketing platform with data based automation, dynamic content and personalization
+Extracts campaign, report, message, bounce, and unsubscribe data from the Mailkit API.
